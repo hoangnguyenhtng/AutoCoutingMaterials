@@ -11,3 +11,14 @@ outputs/*
 !data/crops/.gitkeep
 !data/gallery/.gitkeep
 !outputs/.gitkeep
+
+# Local product manifests and credentials
+data/manifests/
+.env
+.env.*
+!.env.example
+venv/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
