@@ -2,9 +2,13 @@
 
 A **v0.1 product-code recognition and verification prototype** that uses DINOv2 embeddings to compare an individual product crop against a reference gallery.
 
+**Repository:** `vision-product-retrieval`  
+**Technology:** Python 3.10+, PyTorch, DINOv2, YAML, CSV manifests  
+**Visibility:** Public  
+
 [Tiếng Việt — Hướng dẫn đầy đủ](README.vi.md)
 
-Despite the existing repository name, this version addresses single-crop product retrieval; it does not perform tray detection, tray counting, Excel integration, GUI control or PLC communication.
+This version addresses single-crop product retrieval; it does not perform tray detection, tray counting, Excel integration, GUI control or PLC communication.
 
 ## Features
 
@@ -28,6 +32,8 @@ flowchart LR
 ```
 
 ## Quick start
+
+Use the GitHub **Code** menu to copy the current clone URL, clone the repository, and open its root folder. Follow the environment and project-specific instructions below.
 
 Requires Python 3.10 or later. From the repository root:
 
@@ -73,3 +79,13 @@ python -m pytest -q
 ```
 
 The repository's unit tests use mock encoders and do not require downloading DINOv2 weights. Keep real product crops, manifests, local galleries and generated reports out of public commits.
+
+## Verification checklist
+
+Run the manifest audit before building the gallery. Check a known matching crop, a different product, an unregistered code and an unknown crop; report Recall@K, MRR and false accept/reject rates on held-out sessions.
+
+These are recommended verification steps, not a claim that this README update executed builds, tests or device integration. Record the environment, inputs and observed results before relying on the project.
+
+## License and attribution
+
+No root-level license file was found during this review. Do not assume permission to redistribute; retain original credits and check licenses in nested projects, external libraries and assets.
